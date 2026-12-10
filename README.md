@@ -6,7 +6,7 @@
 
 <p><strong>Computer Engineering B.Sc. student at RWTH Aachen University</strong></p>
 
-<p>I build tools for evaluating LLM workflows and simulators for inspecting how software and hardware behave. At Fraunhofer IAIS, my research has focused on agentic AI and LLM tooling.</p>
+<p>I build tools for evaluating LLM workflows and simulators for inspecting how software and hardware behave.</p>
 
 <p>
   <a href="https://ertugrulmutlu.github.io/"><img src="badge-portfolio.svg" alt="Portfolio" /></a>
